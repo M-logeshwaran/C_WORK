@@ -57,53 +57,17 @@ All programs in this repository follow these classification tags:
 
 ## 3. System & Learning Architecture
 
-```mermaid
-flowchart TD
-    subgraph MAIN_BRANCH ["main Branch (Documentation Hub)"]
-        ROOT_README["README.md (Complete Overview)"]
-        ASSETS["assets/ (banner.svg & architecture.svg)"]
-    end
-
-    subgraph BASICS_BRANCH ["BASICS Branch (29 Progressive Exercises)"]
-        IO["Stage 1: I/O & Conditionals (STEP_1 - STEP_8)"]
-        LOOPS["Stage 2: Loops & Number Theory (STEP_9 - STEP_14)"]
-        ARRAYS["Stage 3: 1D Arrays & Search (STEP_15 - STEP_24)"]
-        STRINGS["Stage 4: String Manipulation (STEP_25)"]
-        MATRIX["Stage 5: 2D Matrices & Advanced Array (STEP_26 - STEP_29)"]
-    end
-
-    subgraph DSA_BRANCH ["DSA Branch (Data Structures & Algorithms)"]
-        LL["LINKED_LIST/singly>link.c (Student CRUD List)"]
-        BS["SORTING/BUBBLE_SORT.c"]
-        IS["SORTING/INSERTION_SORT.c"]
-        SS["SORTING/SELECTION_SORT.c"]
-    end
-
-    ROOT_README --> BASICS_BRANCH
-    ROOT_README --> DSA_BRANCH
-    IO --> LOOPS --> ARRAYS --> STRINGS --> MATRIX --> LL & BS & IS & SS
-```
+<p align="center">
+  <img src="./assets/system_architecture.svg" alt="C_WORK Branch and Learning Architecture" width="100%" />
+</p>
 
 ---
 
 ## 4. End-to-End Execution Flow
 
-```mermaid
-sequenceDiagram
-    autonumber
-    actor Dev as Developer / Learner
-    participant Git as Git Repository
-    participant GCC as GCC / Clang Compiler
-    participant Bin as Compiled Executable
-
-    Dev->>Git: git checkout BASICS (or DSA)
-    Dev->>GCC: gcc -std=c11 -Wall <program>.c -lm -o app
-    GCC-->>Dev: Binary artifact (app)
-    Dev->>Bin: ./app
-    Bin->>Dev: Interactive printf() prompt
-    Dev->>Bin: User input via scanf()
-    Bin-->>Dev: Computed result / sorted output / list display
-```
+<p align="center">
+  <img src="./assets/execution_flow.svg" alt="C_WORK Compilation and Execution Flow" width="100%" />
+</p>
 
 ---
 
@@ -207,18 +171,9 @@ gcc -std=c11 -Wall "LINKED_LIST/singly>link.c" -o linked_list && ./linked_list
 
 ## 8. DSA Branch — Data Structures & Algorithms Breakdown
 
-```mermaid
-flowchart LR
-    subgraph LL ["LINKED_LIST/singly>link.c"]
-        HEAD["head -> struct student"] --> N1["roll_no | name | mark | next"] --> N2["roll_no | name | mark | next"] --> NULL_NODE["NULL"]
-    end
-
-    subgraph SORT ["SORTING/"]
-        B["BUBBLE_SORT.c\nAdjacent Swaps"]
-        I["INSERTION_SORT.c\nSorted Prefix Insert"]
-        S["SELECTION_SORT.c\nMin-Index Select"]
-    end
-```
+<p align="center">
+  <img src="./assets/dsa_diagram.svg" alt="C_WORK DSA Linked List and Sorting Overview" width="100%" />
+</p>
 
 | File | Lines | Structure / Algorithm | Description |
 | :--- | :---: | :--- | :--- |

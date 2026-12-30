@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" width="960" height="474" role="img" aria-label="C_WORK Branch &amp; Learning Architecture">
+  <defs>
+    <pattern id="lg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="474" rx="16" fill="#071326" stroke="#334155" stroke-width="1"/>
+  <rect width="960" height="474" rx="16" fill="url(#lg)"/>
+  <circle cx="44" cy="34" r="5" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="60" y="38.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4" fill="#e2e8f0">C_WORK Branch &amp; Learning Architecture</text>
+  <text x="926" y="38" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#64748b">SYSTEM ARCHITECTURE</text>
+  
+  <g>
+    <rect x="34" y="66" width="892" height="104" rx="14" fill="#38bdf8" fill-opacity="0.06" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="50" y="87" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#38bdf8">MAIN BRANCH · DOCUMENTATION HUB</text>
+  </g>
+  <g>
+    <rect x="50.0" y="97" width="277.3" height="59" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="188.7" y="122" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">README.md</text>
+    <text x="188.7" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">Cross-branch guide</text>
+  </g>
+  <g>
+    <rect x="341.3" y="97" width="277.3" height="59" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.15s" repeatCount="indefinite"/>
+    </rect>
+    <text x="480.0" y="122" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">assets/banner.svg</text>
+    <text x="480.0" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">Animated UI hero</text>
+  </g>
+  <g>
+    <rect x="632.7" y="97" width="277.3" height="59" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.3s" repeatCount="indefinite"/>
+    </rect>
+    <text x="771.3" y="122" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">assets/architecture.svg</text>
+    <text x="771.3" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">Live pipeline</text>
+  </g>
+  <g>
+    <line x1="240.0" y1="172.0" x2="240.0" y2="202.0" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="240.0,202.0 235.5,196.0 244.5,196.0" fill="#38bdf8"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.0s" repeatCount="indefinite" path="M 240.0 172.0 L 240.0 202.0"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="480.0" y1="172.0" x2="480.0" y2="202.0" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="480.0,202.0 475.5,196.0 484.5,196.0" fill="#38bdf8"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.2s" repeatCount="indefinite" path="M 480.0 172.0 L 480.0 202.0"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="720.0" y1="172.0" x2="720.0" y2="202.0" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="720.0,202.0 715.5,196.0 724.5,196.0" fill="#38bdf8"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.4s" repeatCount="indefinite" path="M 720.0 172.0 L 720.0 202.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="34" y="204" width="892" height="104" rx="14" fill="#818cf8" fill-opacity="0.06" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="50" y="225" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#818cf8">BASICS BRANCH · 29 PROGRESSIVE EXERCISES</text>
+  </g>
+  <g>
+    <rect x="50.0" y="235" width="160.8" height="59" rx="10" fill="#111827" stroke="#818cf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="130.4" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">STEP_1 .. STEP_8</text>
+    <text x="130.4" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.0" fill="#94a3b8">I/O &amp; Conditionals</text>
+  </g>
+  <g>
+    <rect x="224.8" y="235" width="160.8" height="59" rx="10" fill="#111827" stroke="#818cf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.55s" repeatCount="indefinite"/>
+    </rect>
+    <text x="305.2" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">STEP_9 .. STEP_14</text>
+    <text x="305.2" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.0" fill="#94a3b8">Loops &amp; Numbers</text>
+  </g>
+  <g>
+    <rect x="399.6" y="235" width="160.8" height="59" rx="10" fill="#111827" stroke="#818cf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+    </rect>
+    <text x="480.0" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">STEP_15 .. STEP_24</text>
+    <text x="480.0" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.0" fill="#94a3b8">1D Arrays &amp; Search</text>
+  </g>
+  <g>
+    <rect x="574.4" y="235" width="160.8" height="59" rx="10" fill="#111827" stroke="#818cf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.85s" repeatCount="indefinite"/>
+    </rect>
+    <text x="654.8" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">STEP_25</text>
+    <text x="654.8" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.0" fill="#94a3b8">String Sorting</text>
+  </g>
+  <g>
+    <rect x="749.2" y="235" width="160.8" height="59" rx="10" fill="#111827" stroke="#818cf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="1.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="829.6" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">STEP_26 .. STEP_29</text>
+    <text x="829.6" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.0" fill="#94a3b8">2D Matrices &amp; Sort</text>
+  </g>
+  <g>
+    <line x1="240.0" y1="310.0" x2="240.0" y2="340.0" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="240.0,340.0 235.5,334.0 244.5,334.0" fill="#38bdf8"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.45s" repeatCount="indefinite" path="M 240.0 310.0 L 240.0 340.0"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="480.0" y1="310.0" x2="480.0" y2="340.0" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="480.0,340.0 475.5,334.0 484.5,334.0" fill="#38bdf8"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.65s" repeatCount="indefinite" path="M 480.0 310.0 L 480.0 340.0"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="720.0" y1="310.0" x2="720.0" y2="340.0" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="720.0,340.0 715.5,334.0 724.5,334.0" fill="#38bdf8"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.85s" repeatCount="indefinite" path="M 720.0 310.0 L 720.0 340.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="34" y="342" width="892" height="104" rx="14" fill="#38bdf8" fill-opacity="0.06" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="50" y="363" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#38bdf8">DSA BRANCH · DATA STRUCTURES &amp; ALGORITHMS</text>
+  </g>
+  <g>
+    <rect x="50.0" y="373" width="204.5" height="59" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="152.2" y="398" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">LINKED_LIST/singly&gt;link.c</text>
+    <text x="152.2" y="417" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">Student CRUD List</text>
+  </g>
+  <g>
+    <rect x="268.5" y="373" width="204.5" height="59" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.95s" repeatCount="indefinite"/>
+    </rect>
+    <text x="370.8" y="398" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">BUBBLE_SORT.c</text>
+    <text x="370.8" y="417" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">Adjacent swaps O(n²)</text>
+  </g>
+  <g>
+    <rect x="487.0" y="373" width="204.5" height="59" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="589.2" y="398" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">INSERTION_SORT.c</text>
+    <text x="589.2" y="417" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">Sorted prefix insert</text>
+  </g>
+  <g>
+    <rect x="705.5" y="373" width="204.5" height="59" rx="10" fill="#111827" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="1.25s" repeatCount="indefinite"/>
+    </rect>
+    <text x="807.8" y="398" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">SELECTION_SORT.c</text>
+    <text x="807.8" y="417" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">Min-index select</text>
+  </g>
+</svg>
