@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="C_WORK Learning &amp; Compilation Pipeline">
+  <defs>
+    <pattern id="ag" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="220" rx="16" fill="#071326" stroke="#334155" stroke-width="1"/>
+  <rect width="960" height="220" rx="16" fill="url(#ag)"/>
+  <circle cx="46" cy="36" r="5" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="62" y="40.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.4" fill="#e2e8f0">C_WORK Learning &amp; Compilation Pipeline</text>
+  <text x="920" y="40" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#64748b">LIVE FLOW DIAGRAM</text>
+  
+  <g>
+    <rect x="40.0" y="74" width="153.6" height="104" rx="12" fill="#111827" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3.2s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="52.0" y="86" width="26" height="18" rx="9" fill="#38bdf8" fill-opacity="0.2"/>
+    <text x="65.0" y="98.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#38bdf8">01</text>
+    <text x="116.8" y="126" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f1f5f9">BASICS (29 Files)</text>
+    <text x="116.8" y="150" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">I/O, Loops, Arrays, Matrices</text>
+  </g>
+  <g>
+    <line x1="195.6" y1="126.0" x2="219.6" y2="126.0" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="219.6,126.0 213.6,122.0 213.6,130.0" fill="#38bdf8"/>
+    <circle r="3.5" fill="#34d399">
+      <animateMotion dur="1.4s" begin="0.0s" repeatCount="indefinite" path="M 195.6 126.0 L 219.6 126.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="221.6" y="74" width="153.6" height="104" rx="12" fill="#111827" stroke="#818cf8" stroke-opacity="0.65" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3.2s" begin="0.35s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="233.6" y="86" width="26" height="18" rx="9" fill="#818cf8" fill-opacity="0.2"/>
+    <text x="246.6" y="98.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#818cf8">02</text>
+    <text x="298.4" y="126" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f1f5f9">DSA / LINKED_LIST</text>
+    <text x="298.4" y="150" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">Dynamic Struct Student List</text>
+  </g>
+  <g>
+    <line x1="377.2" y1="126.0" x2="401.2" y2="126.0" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="401.2,126.0 395.2,122.0 395.2,130.0" fill="#38bdf8"/>
+    <circle r="3.5" fill="#34d399">
+      <animateMotion dur="1.4s" begin="0.35s" repeatCount="indefinite" path="M 377.2 126.0 L 401.2 126.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="403.2" y="74" width="153.6" height="104" rx="12" fill="#111827" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3.2s" begin="0.7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="415.2" y="86" width="26" height="18" rx="9" fill="#38bdf8" fill-opacity="0.2"/>
+    <text x="428.2" y="98.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#38bdf8">03</text>
+    <text x="480.0" y="126" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f1f5f9">DSA / SORTING</text>
+    <text x="480.0" y="150" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">Bubble, Insertion, Selection</text>
+  </g>
+  <g>
+    <line x1="558.8" y1="126.0" x2="582.8" y2="126.0" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="582.8,126.0 576.8,122.0 576.8,130.0" fill="#38bdf8"/>
+    <circle r="3.5" fill="#34d399">
+      <animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite" path="M 558.8 126.0 L 582.8 126.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="584.8" y="74" width="153.6" height="104" rx="12" fill="#111827" stroke="#818cf8" stroke-opacity="0.65" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3.2s" begin="1.05s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="596.8" y="86" width="26" height="18" rx="9" fill="#818cf8" fill-opacity="0.2"/>
+    <text x="609.8" y="98.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#818cf8">04</text>
+    <text x="661.6" y="126" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f1f5f9">GCC Compiler</text>
+    <text x="661.6" y="150" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">gcc -Wall -std=c11 file.c</text>
+  </g>
+  <g>
+    <line x1="740.4" y1="126.0" x2="764.4" y2="126.0" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="764.4,126.0 758.4,122.0 758.4,130.0" fill="#38bdf8"/>
+    <circle r="3.5" fill="#34d399">
+      <animateMotion dur="1.4s" begin="1.05s" repeatCount="indefinite" path="M 740.4 126.0 L 764.4 126.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="766.4" y="74" width="153.6" height="104" rx="12" fill="#111827" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3.2s" begin="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="778.4" y="86" width="26" height="18" rx="9" fill="#38bdf8" fill-opacity="0.2"/>
+    <text x="791.4" y="98.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#38bdf8">05</text>
+    <text x="843.2" y="126" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f1f5f9">CLI Execution</text>
+    <text x="843.2" y="150" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">Interactive stdin/stdout</text>
+  </g>
+</svg>
