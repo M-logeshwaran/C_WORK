@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="C_WORK hero banner showing 29 Basics programs, 4 DSA programs, and 33 total C files">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="55%" stop-color="#111a26"/>
+      <stop offset="100%" stop-color="#0c1520"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e2d3f" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="920" height="260" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="920" height="260" fill="url(#bg)"/>
+    <rect width="920" height="260" fill="url(#grid)"/>
+    <rect x="0" y="0" width="920" height="4" fill="url(#accent)"/>
+
+    <!-- Subtle animated hex address stream -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#38bdf8" opacity="0.16">
+      <text x="640" y="34">0x7ff0 0x7ff4 0x7ff8 0x7ffc</text>
+      <text x="610" y="54">0x8000 0x8004 0x8008 0x800c</text>
+      <text x="650" y="74">malloc() -&gt; struct student*</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; -14,0; 0,0" dur="9s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Terminal badge -->
+    <rect x="36" y="28" width="248" height="26" rx="6" fill="#152233" stroke="#28415c"/>
+    <circle cx="51" cy="41" r="4" fill="#fb7185"/>
+    <circle cx="65" cy="41" r="4" fill="#fbbf24"/>
+    <circle cx="79" cy="41" r="4" fill="#34d399"/>
+    <text x="94" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#93c5fd">gcc -std=c99 -Wall main.c</text>
+
+    <!-- Main title -->
+    <text x="36" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="44" font-weight="700" fill="#f8fafc" letter-spacing="1.5">C_WORK</text>
+    <rect x="218" y="75" width="12" height="34" rx="2" fill="#34d399">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="36" y="138" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" fill="#cbd5e1">From your first printf() and loops to matrices, sorting, and linked lists in C.</text>
+
+    <!-- Accent divider -->
+    <line x1="36" y1="158" x2="540" y2="158" stroke="#1e3a5f" stroke-width="1.5"/>
+    <line x1="36" y1="158" x2="176" y2="158" stroke="#38bdf8" stroke-width="2.5">
+      <animate attributeName="x2" values="120;520;120" dur="6s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Metric pills -->
+    <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+      <rect x="36" y="176" width="142" height="58" rx="9" fill="#131f2e" stroke="#264059"/>
+      <text x="52" y="203" font-size="22" font-weight="700" fill="#38bdf8">29</text>
+      <text x="52" y="222" font-size="11.5" fill="#94a3b8">BASICS programs</text>
+
+      <rect x="192" y="176" width="142" height="58" rx="9" fill="#131f2e" stroke="#264059"/>
+      <text x="208" y="203" font-size="22" font-weight="700" fill="#34d399">4</text>
+      <text x="208" y="222" font-size="11.5" fill="#94a3b8">DSA programs</text>
+
+      <rect x="348" y="176" width="142" height="58" rx="9" fill="#131f2e" stroke="#264059"/>
+      <text x="364" y="203" font-size="22" font-weight="700" fill="#fbbf24">33</text>
+      <text x="364" y="222" font-size="11.5" fill="#94a3b8">Total .c files</text>
+
+      <rect x="504" y="176" width="160" height="58" rx="9" fill="#131f2e" stroke="#264059"/>
+      <text x="520" y="203" font-size="20" font-weight="700" fill="#e2e8f0">C99 / GCC</text>
+      <text x="520" y="222" font-size="11.5" fill="#94a3b8">Zero external libs</text>
+    </g>
+
+    <!-- Right-side mini C code card -->
+    <g transform="translate(686, 102)">
+      <rect width="202" height="132" rx="10" fill="#0d1520" stroke="#2b4561"/>
+      <text x="14" y="24" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#64748b">// student node</text>
+      <text x="14" y="44" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#38bdf8">struct student {</text>
+      <text x="24" y="62" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">int roll_no;</text>
+      <text x="24" y="80" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">char name[20];</text>
+      <text x="24" y="98" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">int mark;</text>
+      <text x="24" y="116" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#34d399">*next;</text>
+      <text x="72" y="116" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#38bdf8">};</text>
+      <rect x="0" y="0" width="202" height="132" rx="10" fill="none" stroke="#34d399" stroke-width="1.2" opacity="0.25">
+        <animate attributeName="opacity" values="0.15;0.65;0.15" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="0.5" y="0.5" width="919" height="259" rx="14" fill="none" stroke="#22354a"/>
+  </g>
+</svg>

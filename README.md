@@ -1,223 +1,158 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="C_WORK Animated Banner" width="100%" />
-</p>
+<div align="center">
+
+<img src="./assets/c_hero.svg" alt="C_WORK animated banner showing 29 Basics programs, 4 DSA programs, and 33 total C files" width="100%" />
 
 # C_WORK
-## C Programming Fundamentals, Matrix Operations & Data Structures
 
-[![Language](https://img.shields.io/badge/Language-C_(C99%2FC11)-00599C.svg?style=flat-square&logo=c)](https://en.cppreference.com/w/c)
-[![Compiler](https://img.shields.io/badge/Compiler-GCC_%7C_Clang-4EAA25.svg?style=flat-square)](https://gcc.gnu.org/)
-[![Basics](https://img.shields.io/badge/BASICS_Branch-29_Exercises-38BDF8.svg?style=flat-square)](https://github.com/M-logeshwaran/C_WORK/tree/BASICS)
-[![DSA](https://img.shields.io/badge/DSA_Branch-4_Implementations-818CF8.svg?style=flat-square)](https://github.com/M-logeshwaran/C_WORK/tree/DSA)
-[![Platform](https://img.shields.io/badge/Platform-Windows_%7C_Linux_%7C_macOS-lightgrey.svg?style=flat-square)](#6-compilation--execution-guide)
+**A step-by-step collection of 33 C programs covering fundamentals, arrays, matrices, sorting, and linked lists.**
 
----
+![Language](https://img.shields.io/badge/Language-C%20(C99%2B)-00599C?style=flat-square&logo=c&logoColor=white)
+![Compiler](https://img.shields.io/badge/Compiler-GCC%20%2F%20Clang-38bdf8?style=flat-square)
+![Basics](https://img.shields.io/badge/BASICS-29%20programs-34d399?style=flat-square)
+![DSA](https://img.shields.io/badge/DSA-4%20programs-fbbf24?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-a78bfa?style=flat-square)
 
-## Table of Contents
-1. [Executive Summary & Learning Objective](#1-executive-summary--learning-objective)
-2. [Implementation Taxonomy](#2-implementation-taxonomy)
-3. [System & Learning Architecture](#3-system--learning-architecture)
-4. [End-to-End Execution Flow](#4-end-to-end-execution-flow)
-5. [Branch Architecture & Repository Structure](#5-branch-architecture--repository-structure)
-6. [Compilation & Execution Guide](#6-compilation--execution-guide)
-7. [BASICS Branch — Complete File Inventory (STEP_1 to STEP_29)](#7-basics-branch--complete-file-inventory-step_1-to-step_29)
-8. [DSA Branch — Data Structures & Algorithms Breakdown](#8-dsa-branch--data-structures--algorithms-breakdown)
-9. [Time & Space Complexity Reference](#9-time--space-complexity-reference)
-10. [Known Notes & Compatibility Troubleshooting](#10-known-notes--compatibility-troubleshooting)
-11. [Developer Navigation Guide](#11-developer-navigation-guide)
-12. [Status & License](#12-status--license)
+[Quick Start](#-quick-start) · [Learning Path](#-learning-path) · [Folders](#-folders--file-map) · [Portability Notes](#-portability--known-quirks) · [Extend](#-how-to-use--improve)
+
+</div>
 
 ---
 
-## 1. Executive Summary & Learning Objective
+## 📘 What is this?
 
-**C_WORK** is a structured, progressive C programming repository documenting hands-on mastery from first-principles console I/O and control flow through multi-dimensional arrays, string manipulation, dynamic memory linked lists, and foundational sorting algorithms.
+**C_WORK** is a beginner-friendly practice repository containing **33 standalone C source files** organized in learning order:
 
-Instead of storing everything in a single flat folder, the repository organizes code cleanly across **dedicated Git branches**:
-- **`main`**: Repository overview, animated architecture visuals, and complete cross-branch documentation.
-- **`BASICS`**: 29 sequential, self-contained C programs (`STEP_1.c` through `STEP_29.c`) covering arithmetic, conditionals, loops, number theory, 1D arrays, string sorting, and 2D matrix math.
-- **`DSA`**: Core Data Structures & Algorithms implementations separated into `LINKED_LIST/` (dynamic student record singly linked list) and `SORTING/` (Bubble, Insertion, and Selection Sort).
+- **29 fundamentals exercises** (`BASICS/STEP_1.c` through `STEP_29.c`) that build from `printf`/`scanf` and `if`/`else` up to loops, 1D arrays, binary search, string sorting, and 2D/3D matrices.
+- **4 data structures & algorithms programs** (`DSA/`) covering **Bubble Sort**, **Insertion Sort**, **Selection Sort**, and a menu-driven **Singly Linked List** for student records.
 
-<p align="center">
-  <img src="./assets/architecture.svg" alt="C_WORK Live Flow Architecture" width="100%" />
-</p>
+Every program is self-contained (standard C library only — no third-party dependencies).
 
----
+## 🧭 Which folder do I need?
 
-## 2. Implementation Taxonomy
-
-All programs in this repository follow these classification tags:
-
-- `[IMPLEMENTED]`: Complete, standalone C source file with interactive `stdin`/`stdout` prompts.
-- `[CONSOLE I/O]`: Uses standard `stdio.h` (`printf` / `scanf`) for user-driven testing.
-- `[DYNAMIC MEMORY]`: Uses `malloc` / pointer manipulation on heap-allocated `struct` nodes.
-- `[PLATFORM NOTE]`: Contains legacy Windows header (`<conio.h>`) or filename character requiring minor handling on Linux/macOS.
+- I am brand new to C and want short exercises in order -> [`BASICS/`](./BASICS/README.md) (`STEP_1.c` to `STEP_29.c`)
+- I want to practice sorting algorithms -> [`DSA/SORTING/`](./DSA/SORTING/README.md) (`Bubble`, `Insertion`, `Selection`)
+- I want a pointer & `malloc` linked list example -> [`DSA/LINKED_LIST/`](./DSA/LINKED_LIST/README.md) (`singly_link.c`)
+- I want to browse all visual diagrams -> [`assets/`](./assets/README.md)
 
 ---
 
-## 3. System & Learning Architecture
+## 🚀 Quick Start
 
-<p align="center">
-  <img src="./assets/system_architecture.svg" alt="C_WORK Branch and Learning Architecture" width="100%" />
-</p>
+Install a C compiler (`gcc` via MinGW/MSYS2 on Windows, `sudo apt install gcc` on Ubuntu, or Xcode Command Line Tools on macOS), then clone and compile any file:
 
----
-
-## 4. End-to-End Execution Flow
-
-<p align="center">
-  <img src="./assets/execution_flow.svg" alt="C_WORK Compilation and Execution Flow" width="100%" />
-</p>
-
----
-
-## 5. Branch Architecture & Repository Structure
-
-```text
-C_WORK/
-├── [branch: main]
-│   ├── README.md                       # Master cross-branch documentation
-│   └── assets/
-│       ├── banner.svg                  # Animated UI hero banner
-│       └── architecture.svg            # Animated pipeline flow diagram
-│
-├── [branch: BASICS]
-│   ├── README.md                       # Detailed BASICS branch guide
-│   ├── STEP_1.c  .. STEP_8.c           # Arithmetic, conditionals, switch calculators
-│   ├── STEP_9.c  .. STEP_14.c          # Loops, factorials, Armstrong, primes, tables
-│   ├── STEP_15.c .. STEP_24.c          # 1D array aggregation, search, prime/palindrome filters
-│   ├── STEP_25.c                       # String sorting (ascending & descending)
-│   └── STEP_26.c .. STEP_29.c          # 2D matrix input/display/ops & array sorting
-│
-└── [branch: DSA]
-    ├── README.md                       # Detailed DSA branch guide
-    ├── LINKED_LIST/
-    │   └── singly>link.c               # Student record singly linked list (209 lines)
-    └── SORTING/
-        ├── BUBBLE_SORT.c               # Bubble Sort implementation (45 lines)
-        ├── INSERTION_SORT.c            # Insertion Sort implementation (44 lines)
-        └── SELECTION_SORT.c            # Selection Sort implementation (44 lines)
-```
-
----
-
-## 6. Compilation & Execution Guide
-
-### Prerequisites
-- **GCC** (`gcc --version`) or **Clang** on Linux, macOS, or Windows (MinGW / WSL).
-- Standard C libraries (`stdio.h`, `stdlib.h`, `string.h`, `math.h`).
-
-### Clone & Switch Branches
 ```bash
 git clone https://github.com/M-logeshwaran/C_WORK.git
 cd C_WORK
-
-# Explore C fundamentals
-git checkout BASICS
-
-# Explore Data Structures & Algorithms
-git checkout DSA
 ```
 
-### Compile & Run Any Program
+### Compile & run a Basics program
+
 ```bash
-# General compilation command (include -lm if math.h is used)
-gcc -std=c11 -Wall STEP_12.c -lm -o step12 && ./step12
+gcc -std=c99 -Wall -Wextra BASICS/STEP_1.c -o step1
+./step1
+```
 
-# DSA sorting example
-gcc -std=c11 -Wall SORTING/BUBBLE_SORT.c -o bubble && ./bubble
+On Windows PowerShell / CMD, run `step1.exe` instead of `./step1`.
 
-# DSA linked list example (quote filename because of '>')
-gcc -std=c11 -Wall "LINKED_LIST/singly>link.c" -o linked_list && ./linked_list
+### Compile programs that call `<math.h>` functions
+
+On Linux and macOS, link the math library with `-lm` for `STEP_5.c` (`sqrt`) and `STEP_12.c` (`pow`):
+
+```bash
+gcc -std=c99 BASICS/STEP_5.c -lm -o step5 && ./step5
+gcc -std=c99 BASICS/STEP_12.c -lm -o step12 && ./step12
+```
+
+### Compile & run a DSA program
+
+```bash
+gcc -std=c99 DSA/SORTING/BUBBLE_SORT.c -o bubble && ./bubble
+gcc -std=c99 DSA/LINKED_LIST/singly_link.c -o linked_list && ./linked_list
 ```
 
 ---
 
-## 7. BASICS Branch — Complete File Inventory (`STEP_1` to `STEP_29`)
+## 🧱 Learning Path
 
-| File | Lines | Category | Functional Summary | Status |
-| :--- | :---: | :--- | :--- | :---: |
-| `STEP_1.c` | 13 | Basic I/O | Reads two integers and prints their sum (`a + b`) | `[IMPLEMENTED]` |
-| `STEP_2.c` | 22 | Conditionals | Checks whether a number is positive, negative, or zero | `[IMPLEMENTED]` |
-| `STEP_3.c` | 26 | Conditionals | Finds the largest among three integers (`A`, `B`, `C`) | `[IMPLEMENTED]` |
-| `STEP_4.c` | 26 | Conditionals | Computes student grade band (A / B / C / ...) from marks | `[IMPLEMENTED]` |
-| `STEP_5.c` | 25 | Geometry / Math | Validates triangle angle sum and computes area from 3 sides (`math.h`) | `[IMPLEMENTED]` |
-| `STEP_6.c` | 22 | Conditionals | Checks if a given year is a leap year (`% 4`, `% 100`, `% 400`) | `[IMPLEMENTED]` |
-| `STEP_7.c` | 37 | Calculator | Arithmetic calculator (`+`, `-`, `*`, `/`) using conditional branching | `[IMPLEMENTED]` |
-| `STEP_8.c` | 31 | Calculator | Streamlined arithmetic calculator (`+`, `-`, `*`, `/`) | `[IMPLEMENTED]` |
-| `STEP_9.c` | 27 | Loops | Classifies and counts even and odd numbers across a range | `[IMPLEMENTED]` |
-| `STEP_10.c` | 21 | Loops | Multi-student marks entry (Math, CS, Phy, Chem, Eng) & total calculation | `[IMPLEMENTED]` |
-| `STEP_11.c` | 20 | Loops / Math | Computes factorial of an input integer | `[IMPLEMENTED]` |
-| `STEP_12.c` | 30 | Number Theory | Checks whether an input number is an Armstrong number | `[IMPLEMENTED]` |
-| `STEP_13.c` | 33 | Number Theory | Classifies and counts prime vs. composite numbers in range `[a, b]` | `[IMPLEMENTED]` |
-| `STEP_14.c` | 36 | Nested Loops | Prints formatted multiplication tables for a custom column range | `[IMPLEMENTED]` |
-| `STEP_15.c` | 20 | 1D Arrays | Reads student heights into an array and computes average height | `[IMPLEMENTED]` |
-| `STEP_16.c` | 51 | 1D Arrays | Finds largest and smallest elements inside a user-defined array | `[IMPLEMENTED]` |
-| `STEP_17.c` | 31 | 1D Arrays | Compact min/max finder across an integer array | `[IMPLEMENTED]` |
-| `STEP_18.c` | 36 | 1D Arrays | Array traversal, indexing, and formatted display | `[IMPLEMENTED]` |
-| `STEP_19.c` | 33 | 1D Arrays | Variable-length array (VLA) input and display operations | `[IMPLEMENTED]` |
-| `STEP_20.c` | 43 | Searching | Searches a sorted ascending array for a target element | `[IMPLEMENTED]` |
-| `STEP_21.c` | 61 | 1D Arrays | Finds both the first largest and second largest values in an array | `[IMPLEMENTED]` |
-| `STEP_22.c` | 30 | 1D Arrays | Counts how many palindrome numbers appear in an integer array | `[IMPLEMENTED]` |
-| `STEP_23.c` | 32 | 1D Arrays | Counts prime and composite elements inside an integer array | `[IMPLEMENTED]` |
-| `STEP_24.c` | 40 | 1D Arrays | Computes maximum length of consecutive even numbers in an array | `[IMPLEMENTED]` |
-| `STEP_25.c` | 39 | Strings | Sorts characters of an input string in ascending & descending order | `[IMPLEMENTED]` |
-| `STEP_26.c` | 30 | 2D Matrices | Reads and prints a user-sized `row x col` matrix | `[PLATFORM NOTE]` |
-| `STEP_27.c` | 61 | 2D Matrices | Extended 2D matrix input, formatting, and manipulation | `[IMPLEMENTED]` |
-| `STEP_28.c` | 91 | 2D Matrices | Dual matrix input (`r x c`) and matrix computation | `[IMPLEMENTED]` |
-| `STEP_29.c` | 80 | Arrays / Sorting | Reads an integer array and performs full array sorting | `[IMPLEMENTED]` |
+<div align="center">
+<img src="./assets/c_learning_path.svg" alt="Animated learning progression from STEP_1-8 I/O and decisions to DSA sorting and linked lists" width="100%" />
+</div>
+
+```mermaid
+flowchart LR
+    A["STEP 1-8
+I/O & Decisions"] --> B["STEP 9-14
+Loops & Number Logic"]
+    B --> C["STEP 15-24
+1D Arrays & Search"]
+    C --> D["STEP 25-29
+Strings & Matrices"]
+    D --> E["DSA/SORTING
+Bubble, Insertion, Selection"]
+    E --> F["DSA/LINKED_LIST
+Student Record List"]
+```
 
 ---
 
-## 8. DSA Branch — Data Structures & Algorithms Breakdown
+## 📂 Folders & File Map
 
-<p align="center">
-  <img src="./assets/dsa_diagram.svg" alt="C_WORK DSA Linked List and Sorting Overview" width="100%" />
-</p>
+```text
+C_WORK/
+├── assets/                   # Animated SVG diagrams used in these READMEs
+│   ├── c_hero.svg
+│   ├── c_learning_path.svg
+│   ├── c_linked_list.svg
+│   ├── c_sorting_compare.svg
+│   └── README.md
+├── BASICS/                   # 29 sequential C fundamentals programs
+│   ├── STEP_1.c .. STEP_29.c
+│   └── README.md
+├── DSA/                      # Data structures & algorithms
+│   ├── LINKED_LIST/
+│   │   ├── singly_link.c     # Menu-driven student singly linked list (209 lines)
+│   │   └── README.md
+│   ├── SORTING/
+│   │   ├── BUBBLE_SORT.c     # Bubble sort with early-exit flag (45 lines)
+│   │   ├── INSERTION_SORT.c  # Insertion sort (44 lines)
+│   │   ├── SELECTION_SORT.c  # Selection sort (44 lines)
+│   │   └── README.md
+│   └── README.md
+├── LICENSE                   # MIT License
+└── README.md
+```
 
-| File | Lines | Structure / Algorithm | Description |
+| Folder | Files | What You Learn | Guide |
 | :--- | :---: | :--- | :--- |
-| `LINKED_LIST/singly>link.c` | 209 | Singly Linked List | Menu-driven student database using `struct student { int roll_no; char name[20]; int mark; struct student *next; }` with node insertion and traversal |
-| `SORTING/BUBBLE_SORT.c` | 45 | Bubble Sort | Reads `n` elements and sorts ascending by repeatedly swapping adjacent out-of-order pairs |
-| `SORTING/INSERTION_SORT.c` | 44 | Insertion Sort | Reads `n` elements and inserts each element into its proper position inside the sorted prefix |
-| `SORTING/SELECTION_SORT.c` | 44 | Selection Sort | Reads `n` elements and selects the minimum element in each pass to place at the sorted boundary |
+| `BASICS/` | 29 `.c` | `printf`/`scanf`, conditionals, `switch`, loops, number logic, 1D arrays, binary search, string sorting, 2D/3D matrices | [BASICS/README.md](./BASICS/README.md) |
+| `DSA/SORTING/` | 3 `.c` | In-place comparison sorts (`Bubble`, `Insertion`, `Selection`) using C99 variable-length arrays | [DSA/SORTING/README.md](./DSA/SORTING/README.md) |
+| `DSA/LINKED_LIST/` | 1 `.c` | `struct`, `malloc`/`free`, pointer chaining, CRUD menu operations | [DSA/LINKED_LIST/README.md](./DSA/LINKED_LIST/README.md) |
+| `assets/` | 4 `.svg` | Pure SVG + SMIL animated diagrams (zero external dependencies) | [assets/README.md](./assets/README.md) |
 
 ---
 
-## 9. Time & Space Complexity Reference
+## 💡 Portability & Known Quirks
 
-| Algorithm | Best Time | Average Time | Worst Time | Extra Space |
-| :--- | :---: | :---: | :---: | :---: |
-| **Bubble Sort** (`BUBBLE_SORT.c`) | `O(n)` / `O(n²)` | `O(n²)` | `O(n²)` | `O(1)` |
-| **Insertion Sort** (`INSERTION_SORT.c`) | `O(n)` | `O(n²)` | `O(n²)` | `O(1)` |
-| **Selection Sort** (`SELECTION_SORT.c`) | `O(n²)` | `O(n²)` | `O(n²)` | `O(1)` |
-| **Singly Linked List Traversal** (`singly>link.c`) | `O(n)` | `O(n)` | `O(n)` | `O(1)` |
+Because these programs were written as real coursework/practice exercises, a few small quirks exist in the original code:
 
----
-
-## 10. Known Notes & Compatibility Troubleshooting
-
-1. **`<conio.h>` on Linux/macOS (`BASICS/STEP_26.c`)**:
-   - `conio.h` is a Windows/DOS header and is not available in standard GCC on Linux. Comment out `#include <conio.h>` when compiling on Unix-like systems.
-2. **Special character `>` in filename (`DSA/LINKED_LIST/singly>link.c`)**:
-   - Always quote the path in Bash/Zsh (`"LINKED_LIST/singly>link.c"`) so the shell does not interpret `>` as output redirection.
-3. **Math library linking**:
-   - Pass `-lm` to `gcc` when compiling files that include `<math.h>` (e.g., `STEP_5.c`, `STEP_12.c`, `STEP_28.c`).
-4. **Windows filename restriction**:
-   - On Windows NTFS, `>` is a reserved character; rename `singly>link.c` locally to `singly_link.c` if checking out on Windows.
+- **Windows-safe rename:** On the `DSA` branch the linked list file was named `singly>link.c`. The `>` character is invalid in Windows filenames, so on `main` it is saved as `DSA/LINKED_LIST/singly_link.c` with the exact same source code.
+- **Unused `<conio.h>` header:** `BASICS/STEP_26.c` has `#include <conio.h>` even though it does not call any `conio.h` function. Linux/macOS GCC users should remove that line before compiling.
+- **Variable-length arrays (VLAs):** Several programs (`STEP_19.c`, `STEP_21.c`, `STEP_24.c`, `STEP_26.c`–`STEP_29.c`, and all 3 sorting files) declare `int arr[n];` at runtime. Compile with GCC/Clang (`-std=c99` or newer); MSVC does not support C99 VLAs.
+- **Original branch preservation:** All programs from the `BASICS` and `DSA` branches are consolidated here on `main`, while the original branches remain untouched for history.
+- **Minor logic/print bugs documented per folder:** See [BASICS/README.md](./BASICS/README.md), [DSA/SORTING/README.md](./DSA/SORTING/README.md), and [DSA/LINKED_LIST/README.md](./DSA/LINKED_LIST/README.md) for exact notes (such as `scanf("%s", &op)` in `singly_link.c` and `while(mid!=0)` in `STEP_20.c`) so you can practice debugging them yourself.
 
 ---
 
-## 11. Developer Navigation Guide
+## 🔧 How to Use & Improve
 
-- **Need beginner C syntax & loops?** Switch to branch `BASICS` and start at `STEP_1.c` through `STEP_14.c`.
-- **Need array & matrix problem practice?** Switch to branch `BASICS` and open `STEP_15.c` through `STEP_29.c`.
-- **Need linked list pointer practice?** Switch to branch `DSA` and inspect `LINKED_LIST/singly>link.c`.
-- **Need sorting algorithm implementations?** Switch to branch `DSA` and inspect `SORTING/`.
+1. **Practice debugging with warnings on:** Compile with `gcc -std=c99 -Wall -Wextra -pedantic <file.c>` to catch subtle issues (missing `return` statements, unused headers, format-specifier mismatches).
+2. **Refactor into functions:** Move repeated array input/print loops inside `BASICS/` into reusable `read_array()` and `print_array()` helpers.
+3. **Add `O(n log n)` sorts:** Extend `DSA/SORTING/` with Merge Sort and Quick Sort, then time them against Bubble, Insertion, and Selection Sort on larger inputs.
+4. **Upgrade the linked list:** Fix the menu input buffer (`scanf(" %c", &op)`), add `free_list()` cleanup before exit, and implement sorting by `mark` or `roll_no`.
+5. **Add a `Makefile` or test suite:** Automate compiling all 33 programs and checking outputs with sample stdin files.
 
 ---
 
-## 12. Status & License
+## 📄 License
 
-> [!NOTE]
-> Maintained as part of **M-logeshwaran**'s personal programming learning & practice archive. All programs are educational implementations open for study and reference.
+This repository is licensed under the [MIT License](./LICENSE).

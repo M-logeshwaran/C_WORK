@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="920" height="264" role="img" aria-label="Comparison of Bubble Sort, Insertion Sort, and Selection Sort in DSA/SORTING">
+  <defs>
+    <linearGradient id="stBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="100%" stop-color="#111b28"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="264" rx="14" fill="url(#stBg)" stroke="#22354a"/>
+  <text x="30" y="34" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Sorting Algorithms in DSA/SORTING/</text>
+  <text x="30" y="54" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#94a3b8">All three sort an integer VLA array in place using O(1) extra space.</text>
+
+  <!-- Card 1: Bubble Sort -->
+  <g transform="translate(28, 76)">
+    <rect width="276" height="162" rx="10" fill="#131f2e" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="16" y="26" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#38bdf8">BUBBLE_SORT.c</text>
+    <text x="16" y="44" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Adjacent swaps + early-exit flag (b)</text>
+    <!-- Animated bars -->
+    <g transform="translate(24, 58)">
+      <rect x="0" y="34" width="26" height="28" rx="4" fill="#38bdf8">
+        <animate attributeName="y" values="34;18;34;42;34" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="28;44;28;20;28" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="38" y="10" width="26" height="52" rx="4" fill="#7dd3fc">
+        <animate attributeName="y" values="10;34;26;10;10" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="52;28;36;52;52" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="76" y="24" width="26" height="38" rx="4" fill="#0ea5e9">
+        <animate attributeName="y" values="24;10;38;24;24" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="38;52;24;38;38" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="114" y="40" width="26" height="22" rx="4" fill="#38bdf8">
+        <animate attributeName="y" values="40;26;14;40;40" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="22;36;48;22;22" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="152" y="18" width="26" height="44" rx="4" fill="#0284c7">
+        <animate attributeName="y" values="18;42;8;18;18" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="44;20;54;44;44" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="190" y="6" width="26" height="56" rx="4" fill="#bae6fd"/>
+    </g>
+    <text x="16" y="138" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#cbd5e1">Best: <tspan fill="#34d399">O(n)</tspan>   Avg/Worst: <tspan fill="#fb7185">O(n^2)</tspan></text>
+    <text x="16" y="153" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">Space: O(1)  |  45 lines</text>
+  </g>
+
+  <!-- Card 2: Insertion Sort -->
+  <g transform="translate(322, 76)">
+    <rect width="276" height="162" rx="10" fill="#131f2e" stroke="#34d399" stroke-width="1.3"/>
+    <text x="16" y="26" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#34d399">INSERTION_SORT.c</text>
+    <text x="16" y="44" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Shifts larger items right, inserts key</text>
+    <g transform="translate(24, 58)">
+      <rect x="0" y="42" width="26" height="20" rx="4" fill="#34d399"/>
+      <rect x="38" y="30" width="26" height="32" rx="4" fill="#10b981"/>
+      <rect x="76" y="14" width="26" height="48" rx="4" fill="#6ee7b7">
+        <animate attributeName="x" values="76;114;76" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="114" y="24" width="26" height="38" rx="4" fill="#fbbf24">
+        <animate attributeName="x" values="114;76;114" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="152" y="8" width="26" height="54" rx="4" fill="#059669"/>
+      <rect x="190" y="18" width="26" height="44" rx="4" fill="#34d399" opacity="0.65"/>
+    </g>
+    <text x="16" y="138" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#cbd5e1">Best: <tspan fill="#34d399">O(n)</tspan>   Avg/Worst: <tspan fill="#fb7185">O(n^2)</tspan></text>
+    <text x="16" y="153" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">Space: O(1)  |  44 lines</text>
+  </g>
+
+  <!-- Card 3: Selection Sort -->
+  <g transform="translate(616, 76)">
+    <rect width="276" height="162" rx="10" fill="#131f2e" stroke="#fbbf24" stroke-width="1.3"/>
+    <text x="16" y="26" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#fbbf24">SELECTION_SORT.c</text>
+    <text x="16" y="44" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Finds minimum index (pos), swaps once</text>
+    <g transform="translate(24, 58)">
+      <rect x="0" y="12" width="26" height="50" rx="4" fill="#f59e0b">
+        <animate attributeName="opacity" values="1;0.6;1" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="38" y="34" width="26" height="28" rx="4" fill="#fcd34d"/>
+      <rect x="76" y="20" width="26" height="42" rx="4" fill="#fbbf24"/>
+      <rect x="114" y="46" width="26" height="16" rx="4" fill="#34d399">
+        <animate attributeName="y" values="46;40;46" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="16;22;16" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="152" y="26" width="26" height="36" rx="4" fill="#d97706"/>
+      <rect x="190" y="8" width="26" height="54" rx="4" fill="#fbbf24" opacity="0.7"/>
+    </g>
+    <text x="16" y="138" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#cbd5e1">Best/Avg/Worst: <tspan fill="#fb7185">O(n^2)</tspan></text>
+    <text x="16" y="153" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#94a3b8">Space: O(1)  |  44 lines</text>
+  </g>
+</svg>
